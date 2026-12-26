@@ -79,7 +79,6 @@
  },
  "A5": {
   "queue": [
-   "r3-base-ck-s99",
    "r3-m2f-s99"
   ],
   "active": [
@@ -87,10 +86,14 @@
     "slug": "r3-yolo-e",
     "t": 1798302603.0526836,
     "run": 1798313854.155383
+   },
+   {
+    "slug": "r3-base-ck-s99",
+    "t": 1798315700.7345705
    }
   ],
   "done": [],
   "failed": [],
-  "why": "two sessions already in use"
+  "why": ""
  }
 }
