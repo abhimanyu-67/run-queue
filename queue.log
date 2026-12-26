@@ -1,1 +1,10 @@
 12-26 16:38 UTC  WAITING  A5 r3-base-ck-s99: two sessions already in use
+12-26 19:37 UTC  running  A1 r3-base-ck-s42
+12-26 19:37 UTC  running  A1 r3-m2f-clean-s42
+12-26 19:37 UTC  running  A2 r3-base-ck-s123
+12-26 19:37 UTC  running  A2 r3-m2f-clean-s123
+12-26 19:37 UTC  running  A3 r3-yolo-c
+12-26 19:37 UTC  running  A3 r3-base-ck-s2024
+12-26 19:37 UTC  running  A4 r3-yolo-d
+12-26 19:37 UTC  running  A4 r3-base-ck-s7
+12-26 19:37 UTC  running  A5 r3-yolo-e
