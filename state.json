@@ -1,0 +1,86 @@
+{
+ "A1": {
+  "queue": [
+   "r3-m2f-seen1-s42",
+   "r3-yolo-a"
+  ],
+  "active": [
+   {
+    "slug": "r3-base-ck-s42",
+    "t": 1798302602.514339
+   },
+   {
+    "slug": "r3-m2f-clean-s42",
+    "t": 1798302608.324289
+   }
+  ],
+  "done": [],
+  "failed": []
+ },
+ "A2": {
+  "queue": [
+   "r3-m2f-seen1-s123",
+   "r3-yolo-b"
+  ],
+  "active": [
+   {
+    "slug": "r3-base-ck-s123",
+    "t": 1798302604.1445165
+   },
+   {
+    "slug": "r3-m2f-clean-s123",
+    "t": 1798302609.5432584
+   }
+  ],
+  "done": [],
+  "failed": []
+ },
+ "A3": {
+  "queue": [
+   "r3-m2f-s2024"
+  ],
+  "active": [
+   {
+    "slug": "r3-yolo-c",
+    "t": 1798302603.6615214
+   },
+   {
+    "slug": "r3-base-ck-s2024",
+    "t": 1798302609.3549666
+   }
+  ],
+  "done": [],
+  "failed": []
+ },
+ "A4": {
+  "queue": [
+   "r3-m2f-s7"
+  ],
+  "active": [
+   {
+    "slug": "r3-yolo-d",
+    "t": 1798302603.8019218
+   },
+   {
+    "slug": "r3-base-ck-s7",
+    "t": 1798302609.3127558
+   }
+  ],
+  "done": [],
+  "failed": []
+ },
+ "A5": {
+  "queue": [
+   "r3-base-ck-s99",
+   "r3-m2f-s99"
+  ],
+  "active": [
+   {
+    "slug": "r3-yolo-e",
+    "t": 1798302603.0526836
+   }
+  ],
+  "done": [],
+  "failed": []
+ }
+}

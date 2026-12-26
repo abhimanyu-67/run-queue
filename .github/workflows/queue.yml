@@ -1,0 +1,45 @@
+name: run queue
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,27,47 * * * *"   # backup only; the job loops and starts its own successor
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: run-queue
+  cancel-in-progress: false
+jobs:
+  queue:
+    if: vars.QUEUE_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install -q kaggle==2.2.5 six
+      - name: unpack
+        env: {BUNDLE_KEY: "${{ secrets.BUNDLE_KEY }}"}
+        run: |
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -pass env:BUNDLE_KEY -in bundle.enc -out "$RUNNER_TEMP/b.tgz"
+          mkdir -p "$RUNNER_TEMP/bundle" && tar xzf "$RUNNER_TEMP/b.tgz" -C "$RUNNER_TEMP/bundle"
+          git config user.name "queue"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: queue
+        id: q
+        env:
+          NAME_A1: ${{ secrets.NAME_A1 }}
+          NAME_A2: ${{ secrets.NAME_A2 }}
+          NAME_A3: ${{ secrets.NAME_A3 }}
+          NAME_A4: ${{ secrets.NAME_A4 }}
+          NAME_A5: ${{ secrets.NAME_A5 }}
+          TOKEN_A1: ${{ secrets.TOKEN_A1 }}
+          TOKEN_A2: ${{ secrets.TOKEN_A2 }}
+          TOKEN_A3: ${{ secrets.TOKEN_A3 }}
+          TOKEN_A4: ${{ secrets.TOKEN_A4 }}
+          TOKEN_A5: ${{ secrets.TOKEN_A5 }}
+        run: BUNDLE_DIR="$RUNNER_TEMP/bundle" python -u queue_runner.py
+      - if: steps.q.outputs.again == '1'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh workflow run queue.yml --ref main
