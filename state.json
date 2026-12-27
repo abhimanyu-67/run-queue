@@ -44,7 +44,9 @@
   "why": ""
  },
  "A3": {
-  "queue": [],
+  "queue": [
+   "r3-yolo-g"
+  ],
   "active": [
    {
     "slug": "r3-base-ck-s2024",
@@ -84,7 +86,9 @@
   "why": ""
  },
  "A5": {
-  "queue": [],
+  "queue": [
+   "r3-yolo-f"
+  ],
   "active": [
    {
     "slug": "r3-base-ck-s99",
