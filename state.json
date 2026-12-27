@@ -18,17 +18,12 @@
  },
  "A2": {
   "queue": [],
-  "active": [
-   {
-    "slug": "r3-m2f-seen1-s123",
-    "t": 1798339857.5741415,
-    "run": 1798342644.6239326
-   }
-  ],
+  "active": [],
   "done": [
    "r3-m2f-clean-s123",
    "r3-base-ck-s123",
-   "r3-yolo-b"
+   "r3-yolo-b",
+   "r3-m2f-seen1-s123"
   ],
   "failed": [],
   "why": ""
