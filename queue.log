@@ -26,3 +26,7 @@
 12-27 03:37 UTC  running  A2 r3-m2f-seen1-s123
 12-27 03:52 UTC  running  A1 r3-m2f-seen1-s42
 12-27 05:45 UTC  DONE     A4 r3-base-ck-s7 after 10.1 h
+12-27 05:50 UTC  DONE     A1 r3-base-ck-s42 after 10.2 h
+12-27 05:50 UTC  pushed   A1 r3-yolo-a
+12-27 05:50 UTC  DONE     A2 r3-base-ck-s123 after 10.2 h
+12-27 05:50 UTC  pushed   A2 r3-yolo-b
