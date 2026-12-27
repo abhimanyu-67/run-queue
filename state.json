@@ -48,17 +48,12 @@
  },
  "A5": {
   "queue": [],
-  "active": [
-   {
-    "slug": "r3-yolo-f",
-    "t": 1798361334.37863,
-    "run": 1798368060.9727302
-   }
-  ],
+  "active": [],
   "done": [
    "r3-yolo-e",
    "r3-base-ck-s99",
-   "r3-m2f-s99"
+   "r3-m2f-s99",
+   "r3-yolo-f"
   ],
   "failed": [],
   "why": ""
