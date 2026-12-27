@@ -1,17 +1,12 @@
 {
  "A1": {
   "queue": [],
-  "active": [
-   {
-    "slug": "r3-m2f-seen1-s42",
-    "t": 1798341111.7605197,
-    "run": 1798343562.6410773
-   }
-  ],
+  "active": [],
   "done": [
    "r3-m2f-clean-s42",
    "r3-base-ck-s42",
-   "r3-yolo-a"
+   "r3-yolo-a",
+   "r3-m2f-seen1-s42"
   ],
   "failed": [],
   "why": ""
