@@ -52,16 +52,11 @@
  },
  "A4": {
   "queue": [],
-  "active": [
-   {
-    "slug": "r3-m2f-s7",
-    "t": 1798339550.5372589,
-    "run": 1798342339.7964761
-   }
-  ],
+  "active": [],
   "done": [
    "r3-yolo-d",
-   "r3-base-ck-s7"
+   "r3-base-ck-s7",
+   "r3-m2f-s7"
   ],
   "failed": [],
   "why": ""
